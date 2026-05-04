@@ -21,14 +21,6 @@ git clone https://github.com/buffmaxx65/facebook-product-trend-analyst-skill \
   ~/.openclaw/skills/facebook-product-trend-analyst
 ```
 
-Atau:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/buffmaxx65/facebook-product-trend-analyst-skill/main/install.sh | bash
-```
-
-Periksa isi `install.sh` sebelum dieksekusi.
-
 ## Cara pakai
 
 ```bash
@@ -53,7 +45,6 @@ facebook-product-trend-analyst-skill/
 ├── SKILL.md
 ├── README.md
 ├── LICENSE
-├── install.sh
 └── examples/
     ├── prompts.md
     └── output-sample.md
